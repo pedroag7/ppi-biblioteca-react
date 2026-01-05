@@ -1,25 +1,26 @@
-export function Swiper(props){
+import { Navigation, Pagination } from 'swiper/modules';
+import livroCapa from '../../assets/dunabook.jpg';
+import {Swiper, SwiperSlide } from 'swiper/react';
+
+export function SwiperComponente(props){
     return(
-        <div class=" swiper mySwiper">
-        <div class="swiper-wrapper">
-          {/* <?php
-          $sql = "SELECT * FROM obra WHERE category = 'Ficçao' ORDER BY title DESC LIMIT 18";
-          $result = $strcon->query($sql);
-
-          if ($result->num_rows > 0) {
-
-            while ($obra_data = mysqli_fetch_assoc($result)) {
-              $idObra = $obra_data['idObra'];
-              $capa = $obra_data['cover'];
-
-              echo "<div class=\"swiper-slide\"> <a href=\"./livro/index.php?id=$idObra\"><img src=\"ppi-biblioteca/$capa\" class=\"w-32 h-24 rounded-lg object-cover \"></a></div>";
-            }
-          }
-          ?> */}
-        </div>
-        <div class="swiper-button-next"></div>
-        <div class="swiper-button-prev"></div>
-        <div class="swiper-pagination"></div>
-      </div>
+        <Swiper modules={[Navigation, Pagination]}
+        spaceBetween={10}
+        slidesPerView={5}
+        slidesPerGroup={5}
+        navigation={true}
+        loop={true}
+        loopAddBlankSlides={true}
+        pagination={{clickable: true}}
+        className='mySwipper'>   
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+          <SwiperSlide><a href=""><img src={livroCapa} className="w-20 h-24 rounded-lg object-cover"/></a></SwiperSlide>
+        </Swiper>
     )
 }
