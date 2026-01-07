@@ -5,7 +5,6 @@ import {Swiper, SwiperSlide } from 'swiper/react';
 export function SwiperComponente(props){
     return(
         <Swiper modules={[Navigation, Pagination]}
-        spaceBetween={10}
         slidesPerView={5}
         slidesPerGroup={5}
         navigation={true}
