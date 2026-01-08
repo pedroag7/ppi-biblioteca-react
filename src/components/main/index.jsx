@@ -7,4 +7,4 @@ export function Main(props){
         {props.children}
     </div>
     )
-}
+} 
