@@ -6,7 +6,6 @@ export default function HomePage() {
   return (
     <>
     <Main>
-      <HeaderComponente />
       <div className="p-3 mx-auto pt-5 max-w-screen-xl  text-gray-500">
         <h1 className="md:text-xl text-left md:pl-24 ml-2 text-xl text-green-500  ">
           {" "}
